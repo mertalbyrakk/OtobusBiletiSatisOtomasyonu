@@ -1,0 +1,27 @@
+# Derleme çıktıları
+bin/
+obj/
+[Dd]ebug/
+[Rr]elease/
+publish/
+
+# Visual Studio / Rider / VS Code
+.vs/
+.idea/
+.vscode/
+*.user
+*.suo
+*.userprefs
+
+# NuGet
+*.nupkg
+packages/
+
+# Yerel SQLite veritabanı (uygulama ilk çalıştırmada kendisi oluşturur)
+*.db
+*.db-shm
+*.db-wal
+
+# İşletim sistemi dosyaları
+Thumbs.db
+.DS_Store
